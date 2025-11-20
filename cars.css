@@ -1,0 +1,142 @@
+header {
+height: 7vh;
+width: 100%;
+background-color: white;
+display: flex;
+justify-content: center;
+position: fixed;
+z-index: 5;
+}
+nav {
+width: 90%;
+display: flex;
+align-items: center;
+justify-content:space-between;
+}
+#logo a {
+font-family: "Rubik Maps", system-ui;
+font-weight: 400;
+font-style: normal;
+font-size: 35pt;
+text-decoration: none;
+background-image: linear-gradient(to right, #0DE2FA,#0DFF15, #F739F7);
+background-clip: text;
+box-decoration-break: clone;
+}
+ul{
+display: flex;
+align-items: center;
+margin-right: 100px;
+}
+li {
+margin: 20px;
+list-style: none;
+}
+li a {
+font-family: "Roboto", sans-serif;
+font-size:25pt;
+font-weight: 300;
+text-decoration: none;
+color: #0DE2FA;
+}
+
+
+
+#separator {
+height: 10vh;
+width: 100%;
+}
+#header {
+height: 7vh;
+width: 100%;
+}
+.individ{
+    position: relative;
+    top: 50px;
+}
+#header p {
+font-family: "Roboto", sans-serif;
+font-size: 35pt;
+margin: 0;
+text-align: center;
+color: #DC9B32;
+}
+#content {
+height: 83vh;
+width: 100%;
+display: flex;
+justify-content: center;
+}
+#cars {
+width: 80%;
+display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr;
+place-items: center;
+}
+.car {
+    position: relative;
+    top: 70px;
+width: 260px;
+height: 295px;
+background-color: #4b4848;
+border-radius: 40px;
+display: flex;
+justify-content: center;
+align-items:end;
+margin-bottom: 10px;
+}
+.car p {
+font-size: 30pt;
+color:white;
+font-weight:lighter;
+font-family: "Roboto", sans-serif;
+}
+.car_tesla {
+background-image: url(images/Tesla.jpg);
+background-repeat: no-repeat;
+position: relative;
+background-position: -20px -100px;
+}
+.car_BMW {
+background-image: url(images/BMW.jpg);
+background-repeat: no-repeat;
+position: relative;
+background-position: -15px -70px;
+}
+.car_Mercedes-Benz {
+background-image: url(images/Merc.jpg);
+background-repeat: no-repeat;
+position: relative;
+background-position: -15px -70px;
+
+text-align: center;
+}
+.car_Land_Rover {
+background-image: url(images/LR.jpg);
+background-repeat: no-repeat;
+position: relative;
+background-position: -40px -80px;
+}
+.car_Bentley {
+background-image: url(images/Bentley.jpg);
+background-repeat: no-repeat;
+background-position: -20px -70px;
+}
+.car_Rolls-Royce {
+background-image: url(images/Rolls-Royce.jpg);
+background-repeat: no-repeat;
+background-position: -40px -150px;
+}
+.car_Porsche {
+background-image: url(images/Porsche.jpg);
+background-repeat: no-repeat;
+background-position: -35px -10px;
+}
+.car_Lamborghini {
+background-image: url(images/Lamborghini.jpg);
+background-repeat: no-repeat;
+background-position: -25px -190px;
+}
+
+
+
